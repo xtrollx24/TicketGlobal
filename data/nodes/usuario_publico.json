@@ -1,0 +1,30 @@
+[
+    {
+        "id_usuario": 1,
+        "nombre_completo": "Carlos Méndez (Fan MX)",
+        "correo": "carlos.fan@ticketglobal.com",
+        "pais_residencia": "Mexico",
+        "rol": "Comprador"
+    },
+    {
+        "id_usuario": 2,
+        "nombre_completo": "Laura Gómez (Organizadora)",
+        "correo": "laura.org@ticketglobal.com",
+        "pais_residencia": "Mexico",
+        "rol": "Organizador_Evento"
+    },
+    {
+        "id_usuario": 3,
+        "nombre_completo": "Admin DBA Mesh",
+        "correo": "dba@ticketglobal.com",
+        "pais_residencia": "Mexico",
+        "rol": "Equipo_Tecnico"
+    },
+    {
+        "id_usuario": 4,
+        "nombre_completo": "Emily Carter (Fan US)",
+        "correo": "emily.fan@ticketglobal.com",
+        "pais_residencia": "EE.UU.",
+        "rol": "Comprador"
+    }
+]

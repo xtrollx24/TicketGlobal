@@ -1,0 +1,266 @@
+{
+    "region": "us",
+    "evento_us": [
+        {
+            "id_evento": 201,
+            "nombre_evento": "Cyber Synth Arena Live",
+            "artista": "The Midnight Pulse",
+            "pais_sede": "EE.UU.",
+            "ciudad": "AT&T Stadium, Dallas",
+            "fecha_evento": "2027-01-15 21:00:00",
+            "id_organizador": 2
+        }
+    ],
+    "asiento_us": [
+        {
+            "id_asiento": 20101,
+            "id_evento": 201,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A1",
+            "precio": 3200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20102,
+            "id_evento": 201,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A2",
+            "precio": 3200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20103,
+            "id_evento": 201,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A3",
+            "precio": 3200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20104,
+            "id_evento": 201,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A4",
+            "precio": 3200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20105,
+            "id_evento": 201,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A5",
+            "precio": 3200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20106,
+            "id_evento": 201,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A6",
+            "precio": 3200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20107,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B1",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20108,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B2",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20109,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B3",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20110,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B4",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20111,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B5",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20112,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B6",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20113,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B7",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20114,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B8",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20115,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C1",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20116,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C2",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20117,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C3",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20118,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C4",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20119,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C5",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20120,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C6",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20121,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C7",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20122,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C8",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20123,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C9",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20124,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C10",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        }
+    ],
+    "usuario_privado_us": [
+        {
+            "id_usuario": 4,
+            "token_tarjeta": "tok_mc_us_9012",
+            "direccion_facturacion": "742 Evergreen Terrace, Dallas, TX",
+            "telefono": "+1 214 555 0199"
+        }
+    ],
+    "compra_us": [],
+    "detalle_boleto_us": []
+}

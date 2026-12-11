@@ -1,0 +1,1003 @@
+{
+    "actualizado_en": "2026-12-01T17:51:03+00:00",
+    "eventos": [
+        {
+            "id_evento": 101,
+            "nombre_evento": "Tour Mundial Noches de Neón",
+            "artista": "Estrella Latina",
+            "pais_sede": "Mexico",
+            "ciudad": "Estadio Azteca, CDMX",
+            "fecha_evento": "2026-12-18 20:30:00",
+            "id_organizador": 2
+        },
+        {
+            "id_evento": 102,
+            "nombre_evento": "Clásico Nacional Final",
+            "artista": "Liga MX",
+            "pais_sede": "Mexico",
+            "ciudad": "Estadio Akron, Guadalajara",
+            "fecha_evento": "2026-12-22 19:00:00",
+            "id_organizador": 2
+        },
+        {
+            "id_evento": 201,
+            "nombre_evento": "Cyber Synth Arena Live",
+            "artista": "The Midnight Pulse",
+            "pais_sede": "EE.UU.",
+            "ciudad": "AT&T Stadium, Dallas",
+            "fecha_evento": "2027-01-15 21:00:00",
+            "id_organizador": 2
+        },
+        {
+            "id_evento": 301,
+            "nombre_evento": "Copa Europea Gran Final",
+            "artista": "UEFA Champions",
+            "pais_sede": "Europa",
+            "ciudad": "Santiago Bernabéu, Madrid",
+            "fecha_evento": "2027-02-10 20:45:00",
+            "id_organizador": 2
+        }
+    ],
+    "asientos": [
+        {
+            "id_asiento": 10101,
+            "id_evento": 101,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A1",
+            "precio": 2500,
+            "estado_bloqueo": "Vendido",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10102,
+            "id_evento": 101,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A2",
+            "precio": 2500,
+            "estado_bloqueo": "Vendido",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10103,
+            "id_evento": 101,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A3",
+            "precio": 2500,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10104,
+            "id_evento": 101,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A4",
+            "precio": 2500,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10105,
+            "id_evento": 101,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A5",
+            "precio": 2500,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10106,
+            "id_evento": 101,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A6",
+            "precio": 2500,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10107,
+            "id_evento": 101,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B1",
+            "precio": 1400,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10108,
+            "id_evento": 101,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B2",
+            "precio": 1400,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10109,
+            "id_evento": 101,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B3",
+            "precio": 1400,
+            "estado_bloqueo": "Vendido",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10110,
+            "id_evento": 101,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B4",
+            "precio": 1400,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10111,
+            "id_evento": 101,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B5",
+            "precio": 1400,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10112,
+            "id_evento": 101,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B6",
+            "precio": 1400,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10113,
+            "id_evento": 101,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B7",
+            "precio": 1400,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10114,
+            "id_evento": 101,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B8",
+            "precio": 1400,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10115,
+            "id_evento": 101,
+            "zona": "General",
+            "seccion_fila": "General - C1",
+            "precio": 750,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10116,
+            "id_evento": 101,
+            "zona": "General",
+            "seccion_fila": "General - C2",
+            "precio": 750,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10117,
+            "id_evento": 101,
+            "zona": "General",
+            "seccion_fila": "General - C3",
+            "precio": 750,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10118,
+            "id_evento": 101,
+            "zona": "General",
+            "seccion_fila": "General - C4",
+            "precio": 750,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10119,
+            "id_evento": 101,
+            "zona": "General",
+            "seccion_fila": "General - C5",
+            "precio": 750,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10120,
+            "id_evento": 101,
+            "zona": "General",
+            "seccion_fila": "General - C6",
+            "precio": 750,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10121,
+            "id_evento": 101,
+            "zona": "General",
+            "seccion_fila": "General - C7",
+            "precio": 750,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10122,
+            "id_evento": 101,
+            "zona": "General",
+            "seccion_fila": "General - C8",
+            "precio": 750,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10123,
+            "id_evento": 101,
+            "zona": "General",
+            "seccion_fila": "General - C9",
+            "precio": 750,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10124,
+            "id_evento": 101,
+            "zona": "General",
+            "seccion_fila": "General - C10",
+            "precio": 750,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10201,
+            "id_evento": 102,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A1",
+            "precio": 2200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10202,
+            "id_evento": 102,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A2",
+            "precio": 2200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10203,
+            "id_evento": 102,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A3",
+            "precio": 2200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10204,
+            "id_evento": 102,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A4",
+            "precio": 2200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10205,
+            "id_evento": 102,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A5",
+            "precio": 2200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10206,
+            "id_evento": 102,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A6",
+            "precio": 2200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10207,
+            "id_evento": 102,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B1",
+            "precio": 1200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10208,
+            "id_evento": 102,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B2",
+            "precio": 1200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10209,
+            "id_evento": 102,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B3",
+            "precio": 1200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10210,
+            "id_evento": 102,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B4",
+            "precio": 1200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10211,
+            "id_evento": 102,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B5",
+            "precio": 1200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10212,
+            "id_evento": 102,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B6",
+            "precio": 1200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10213,
+            "id_evento": 102,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B7",
+            "precio": 1200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10214,
+            "id_evento": 102,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B8",
+            "precio": 1200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10215,
+            "id_evento": 102,
+            "zona": "General",
+            "seccion_fila": "General - C1",
+            "precio": 650,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10216,
+            "id_evento": 102,
+            "zona": "General",
+            "seccion_fila": "General - C2",
+            "precio": 650,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10217,
+            "id_evento": 102,
+            "zona": "General",
+            "seccion_fila": "General - C3",
+            "precio": 650,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10218,
+            "id_evento": 102,
+            "zona": "General",
+            "seccion_fila": "General - C4",
+            "precio": 650,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10219,
+            "id_evento": 102,
+            "zona": "General",
+            "seccion_fila": "General - C5",
+            "precio": 650,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10220,
+            "id_evento": 102,
+            "zona": "General",
+            "seccion_fila": "General - C6",
+            "precio": 650,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10221,
+            "id_evento": 102,
+            "zona": "General",
+            "seccion_fila": "General - C7",
+            "precio": 650,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10222,
+            "id_evento": 102,
+            "zona": "General",
+            "seccion_fila": "General - C8",
+            "precio": 650,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10223,
+            "id_evento": 102,
+            "zona": "General",
+            "seccion_fila": "General - C9",
+            "precio": 650,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 10224,
+            "id_evento": 102,
+            "zona": "General",
+            "seccion_fila": "General - C10",
+            "precio": 650,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20101,
+            "id_evento": 201,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A1",
+            "precio": 3200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20102,
+            "id_evento": 201,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A2",
+            "precio": 3200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20103,
+            "id_evento": 201,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A3",
+            "precio": 3200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20104,
+            "id_evento": 201,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A4",
+            "precio": 3200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20105,
+            "id_evento": 201,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A5",
+            "precio": 3200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20106,
+            "id_evento": 201,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A6",
+            "precio": 3200,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20107,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B1",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20108,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B2",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20109,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B3",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20110,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B4",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20111,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B5",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20112,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B6",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20113,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B7",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20114,
+            "id_evento": 201,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B8",
+            "precio": 1800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20115,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C1",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20116,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C2",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20117,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C3",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20118,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C4",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20119,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C5",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20120,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C6",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20121,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C7",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20122,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C8",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20123,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C9",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 20124,
+            "id_evento": 201,
+            "zona": "General",
+            "seccion_fila": "General - C10",
+            "precio": 950,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30101,
+            "id_evento": 301,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A1",
+            "precio": 3800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30102,
+            "id_evento": 301,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A2",
+            "precio": 3800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30103,
+            "id_evento": 301,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A3",
+            "precio": 3800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30104,
+            "id_evento": 301,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A4",
+            "precio": 3800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30105,
+            "id_evento": 301,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A5",
+            "precio": 3800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30106,
+            "id_evento": 301,
+            "zona": "VIP",
+            "seccion_fila": "VIP - A6",
+            "precio": 3800,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30107,
+            "id_evento": 301,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B1",
+            "precio": 2100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30108,
+            "id_evento": 301,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B2",
+            "precio": 2100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30109,
+            "id_evento": 301,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B3",
+            "precio": 2100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30110,
+            "id_evento": 301,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B4",
+            "precio": 2100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30111,
+            "id_evento": 301,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B5",
+            "precio": 2100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30112,
+            "id_evento": 301,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B6",
+            "precio": 2100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30113,
+            "id_evento": 301,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B7",
+            "precio": 2100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30114,
+            "id_evento": 301,
+            "zona": "Platea",
+            "seccion_fila": "Platea - B8",
+            "precio": 2100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30115,
+            "id_evento": 301,
+            "zona": "General",
+            "seccion_fila": "General - C1",
+            "precio": 1100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30116,
+            "id_evento": 301,
+            "zona": "General",
+            "seccion_fila": "General - C2",
+            "precio": 1100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30117,
+            "id_evento": 301,
+            "zona": "General",
+            "seccion_fila": "General - C3",
+            "precio": 1100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30118,
+            "id_evento": 301,
+            "zona": "General",
+            "seccion_fila": "General - C4",
+            "precio": 1100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30119,
+            "id_evento": 301,
+            "zona": "General",
+            "seccion_fila": "General - C5",
+            "precio": 1100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30120,
+            "id_evento": 301,
+            "zona": "General",
+            "seccion_fila": "General - C6",
+            "precio": 1100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30121,
+            "id_evento": 301,
+            "zona": "General",
+            "seccion_fila": "General - C7",
+            "precio": 1100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30122,
+            "id_evento": 301,
+            "zona": "General",
+            "seccion_fila": "General - C8",
+            "precio": 1100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30123,
+            "id_evento": 301,
+            "zona": "General",
+            "seccion_fila": "General - C9",
+            "precio": 1100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        },
+        {
+            "id_asiento": 30124,
+            "id_evento": 301,
+            "zona": "General",
+            "seccion_fila": "General - C10",
+            "precio": 1100,
+            "estado_bloqueo": "Disponible",
+            "congelado_por": null,
+            "congelado_hasta": null
+        }
+    ]
+}

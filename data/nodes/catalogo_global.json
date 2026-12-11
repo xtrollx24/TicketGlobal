@@ -1,0 +1,73 @@
+{
+    "nodos": {
+        "mx": {
+            "id": "mx",
+            "nombre": "Nodo Regional México",
+            "ubicacion": "Ciudad de México \/ Jala Edge",
+            "estado": "online",
+            "respaldo_estado": "standby",
+            "latencia_ms": 18,
+            "ultima_sincronizacion": "2026-12-01T17:51:03+00:00"
+        },
+        "us": {
+            "id": "us",
+            "nombre": "Nodo Regional EE.UU.",
+            "ubicacion": "Dallas, TX",
+            "estado": "online",
+            "respaldo_estado": "standby",
+            "latencia_ms": 34,
+            "ultima_sincronizacion": "2026-12-01T17:51:03+00:00"
+        },
+        "eu": {
+            "id": "eu",
+            "nombre": "Nodo Regional Europa",
+            "ubicacion": "Madrid \/ Frankfurt",
+            "estado": "online",
+            "respaldo_estado": "standby",
+            "latencia_ms": 62,
+            "ultima_sincronizacion": "2026-12-01T17:51:03+00:00"
+        },
+        "cache_global": {
+            "id": "cache_global",
+            "nombre": "Nodos Perimetrales (Caché Global)",
+            "ubicacion": "Edge Mundial (Solo Lectura)",
+            "estado": "online",
+            "latencia_ms": 9,
+            "ultima_sincronizacion": "2026-12-01T17:51:03+00:00"
+        },
+        "cdn": {
+            "id": "cdn",
+            "nombre": "Servidores CDN Independientes",
+            "ubicacion": "Multimedia \/ Estático",
+            "estado": "online",
+            "latencia_ms": 7,
+            "ultima_sincronizacion": "2026-12-01T17:51:03+00:00"
+        }
+    },
+    "fragmentos": [
+        {
+            "tabla": "EVENTO \/ ASIENTO",
+            "tipo": "Horizontal Primaria",
+            "criterio": "pais_sede = 'Mexico' | 'EE.UU.' | 'Europa'",
+            "fragmentos": "evento_mx, asiento_mx, evento_us, asiento_us, evento_eu, asiento_eu",
+            "ubicacion": "Nodos Regionales (MX, EE.UU., Europa) + Réplicas de lectura en Caché Global",
+            "replicacion": "Síncrona en respaldo regional; Caché Global solo lectura"
+        },
+        {
+            "tabla": "USUARIO (Público \/ Privado)",
+            "tipo": "Vertical + Horizontal",
+            "criterio": "Separación datos acceso vs datos financieros por pais_residencia",
+            "fragmentos": "usuario_publico, usuario_privado_mx, usuario_privado_us, usuario_privado_eu",
+            "ubicacion": "usuario_publico en Nodos Regionales; usuario_privado exclusivamente en Nodo Local del país",
+            "replicacion": "usuario_privado NO replicado fuera del país"
+        },
+        {
+            "tabla": "COMPRA \/ DETALLE_BOLETO",
+            "tipo": "Horizontal Derivada",
+            "criterio": "Derivada según id_evento \/ pais_sede de la transacción",
+            "fragmentos": "compra_mx, compra_us, compra_eu",
+            "ubicacion": "Nodo Regional correspondiente a la sede del evento",
+            "replicacion": "Síncrona entre nodos de respaldo de la misma región"
+        }
+    ]
+}
